@@ -138,7 +138,7 @@ python main.py --check
 
 ### Ollama (Remote Server)
 
-NoteSpaceLLM can connect to a remote Ollama server, e.g. via [ellmos-stack](https://github.com/ellmos-ai/ellmos-stack):
+NoteSpaceLLM can connect to a remote Ollama server, e.g. via [ellmos-stack](https://github.com/open201miles/201miles-stack):
 
 1. In the app: Menu > LLM > Settings
 2. **Ollama URL:** `http://your-server:11435` (or your port)
@@ -393,7 +393,7 @@ Unter Windows alternativ per `start.bat`. Build: `build_exe.bat`
 
 Konfigurierbare Server-URL und Modell werden in den appweiten LLM-Einstellungen
 oder im ausgewählten Verbindungsprofil verwaltet, nicht pro Projekt. Kompatibel
-mit [ellmos-stack](https://github.com/ellmos-ai/ellmos-stack).
+mit [ellmos-stack](https://github.com/open201miles/201miles-stack).
 
 Gespeicherte API-Schlüssel verwendet die App über den nativen Zugangsdienst des
 Betriebssystems. `NOTESPACELLM_OLLAMA_API_KEY` überschreibt den gespeicherten

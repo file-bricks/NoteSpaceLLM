@@ -127,7 +127,7 @@ python main.py --check
 
 ### Ollama (Remote Server)
 
-NoteSpaceLLM kann mit entfernten Ollama-Instanzen verbunden werden (z. B. via [ellmos-stack](https://github.com/ellmos-ai/ellmos-stack)):
+NoteSpaceLLM kann mit entfernten Ollama-Instanzen verbunden werden (z. B. via [ellmos-stack](https://github.com/open201miles/201miles-stack)):
 
 1. In der App: Menü > LLM > Einstellungen
 2. **Ollama URL:** `http://dein-server:11435`
